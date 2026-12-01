@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+</head>
+
+<body>
+    <h1 align="center">STUDENT ADMISSION FORM</h1>
+    <h3 align="center">ABC College - Admission 2026</h3>
+
+    <hr>
+    <!-- we have a builtin outline called fieldset  -->
+    <form action="" >
+        <fieldset>
+
+        <legend>Personal Info</legend>
+        <p>
+
+            <label>Full name: </label>
+            <input type="text" name="fullname" placeholder="Enter your name">
+        </p>
+        <p>
+            <label>DOB: </label>
+
+            <input type="date" name="dob">
+        </p>
+
+        <p>
+
+            <label>Gender: </label>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">Female
+        </p>
+
+        <p>
+
+            <label>Email: </label>
+            <input type="email" name="email" placeholder="Enter Email">
+
+        </p>
+        <p>
+
+            <label>Mobile Number: </label>
+            <input type="tel" name="mobile" placeholder="Enter Mobile">
+
+        </p>
+
+        <p>
+
+           Address:
+           <br>
+            <textarea cols="30" rows="3" name="address" id="address" placeholder="Enter Your Address"></textarea>
+        </p>
+
+        <p>
+            <label for="">Nationality: </label><br>
+            IND
+            <input type="radio" name="nationality" value="indian">
+            NRI
+            <input type="radio" name="nationality" value="nri">
+        </p>
+    </fieldset>
+
+    <!-- Lets take documents -->
+
+    <fieldset>
+        <legend>Documents</legend>
+
+        <p>
+            <label for="">10th Result : </label>
+            <input type="file" name="10thMarksheet" id="">
+        </p>
+        <p>
+            <label for="">12th Result : </label>
+            <input type="file" name="12thMarksheet" id="">
+        </p>
+
+    </fieldset>
+
+
+    <fieldset>
+        <legend>Course Selection</legend>
+
+        <p>
+            Select Course: 
+            <select name="course">
+                <option value="">Select course</option>
+    
+                <option value="BCS">BCS</option>
+                <option value="BCA">BCA</option>
+                <option value="BCOM">BCOM</option>
+                <option value="BA">BA</option>
+                <option value="BE">BE</option>
+            </select>
+        </p>
+    </fieldset>
+
+    <hr>
+
+    <p align="center">
+        <input type="submit" value="Submit Application">
+    </p>
+
+
+    </form>
+
+</body>
+
+</html>
