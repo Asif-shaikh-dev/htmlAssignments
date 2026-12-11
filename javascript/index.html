@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./main2.js"></script>
+</head>
+<script>
+function linearSearch(arr,search){
+  
+    for(let i=0;i<arr.length;i++){
+    if(arr[i]==search){
+       return "Found";
+    }
+    return "Not Found"
+}
+
+}
+
+
+
+let arr =[1,2,3,4,5,6,7,8,9];
+let search = 9;
+
+// console.log(linearSearch(arr,search))
+
+
+function binarySearch(arr,target){
+    let low=0;
+    let high = arr.length-1;
+    // console.log(high)
+
+    while(low<=high){
+        let mid =parseInt((low+high)/2);
+        // console.log(mid)
+        if(arr[mid]==target){
+            return mid;
+        }else if(arr[mid]<target){
+            low = mid+1;
+        }else{
+            high = mid-1;
+        }
+    }
+
+    return -1;
+
+
+}
+
+// console.log(binarySearch(arr,search));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+<body>
+    
+</body>
+</html>

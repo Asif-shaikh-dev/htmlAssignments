@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function isPalindromeNum(num){
+            let temp = num;
+            let reverse=0;
+
+            while(temp>0){
+                let digit = temp%10;
+                reverse =  reverse*10 + digit;
+                temp = parseInt(temp/10);
+            }
+
+            return reverse==num?"Yes it is palindrome" : "No its not a palindrome";
+
+
+            
+
+        }
+        //1221 -> reverse -> 1221
+        //digit = 1
+        //reverse = 1 = 10 + 2 = 120 + 2 =1220+1
+        //1221
+
+        function isPalindromeString(str){
+           let revStr = str.split("").reverse().join("");
+           return str==revStr ? "Yes its a palindrome String" :"No its not a palindrome String";
+        }
+        //madam -> ['m','a','d','a','m']
+
+        // console.log(isPalindromeNum(1222))
+       console.log( isPalindromeString("asif"))
+        
+
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

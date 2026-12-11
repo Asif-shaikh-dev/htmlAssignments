@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<script>
+    let num = 153;
+
+
+    function armStrongNumber(num){
+        //first let count of numbers
+        let temp = num;
+        let digits = 0;
+        
+        while(temp>0){
+            digits++;
+            temp = parseInt(temp/10);
+        }
+
+        console.log("Count of numbers : "+digits);
+
+        temp = num;
+        let sum=0;
+
+        while(temp>0){
+            // we take last digit of our variable
+            let digit = temp%10;
+           //1 5 3 
+           //first 3 will be taken
+
+           //then lets add this to our sum
+           sum += Math.pow(digit,digits)
+           temp = parseInt(temp/10);
+           //1
+        }
+
+        // 1 5 3
+        // temp%10 -
+
+        return sum==num ? "Yes it is a armstrong" : "No its not armstrong";
+
+
+    }
+
+    console.log(armStrongNumber(153))
+
+    
+
+</script>
+
+<body>
+    
+</body>
+</html>

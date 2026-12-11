@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./main3.js"></script>
+
+    <style>
+    .clicked{
+        background-color: black;
+        color: white;
+        
+        border: none;
+        border: 1px solid red;
+
+
+    }
+    #box{
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        
+    }
+    button{
+        display: inline-block;
+    }
+
+    </style>
+</head>
+<body>
+    <button id="sub-btn" onclick="changeText()">Subscribe</button>
+    <br><br>
+    <div id="box">MyDiv</div>
+
+    <button  onclick="changeDivColor()">Change Color</button>
+    <button  onclick="toggleDiv()">toggle Div</button>
+    <button  onclick="increaseWidth()">Increase Width</button>
+    <button  onclick="decreaseWidth()">Decrease Width</button>
+    <br><br>
+    <img id="image" src="../Images/grid_image3.png" alt="">
+    <button onclick="changeImg()">Change Img</button>
+
+
+    <input type="text" placeholder="Type something....">
+    <button onclick="countChar()">Count Characters</button>
+    <p  id="result">hi</p>
+
+
+</body>
+</html>

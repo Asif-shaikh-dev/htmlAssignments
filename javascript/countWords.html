@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    let str = "one two three four five";
+   
+
+    function countWords(str){
+         let wordCount=0;
+    for(let i=0;i<str.length;i++){
+        if(str[i]==' '){
+            wordCount++;
+        }
+    }
+
+    console.log(wordCount+1)
+    }
+
+    let str1 = "asifshaikhz" //10
+    let charCount=0;
+    function countChars(str1){
+        for(let i=0;i<str1.length;i++){
+            if((str1[i]>='a' && str1[i] <='z') || (str1[i] >='A' && str1[i]<='Z')){
+
+                charCount++;
+            }
+        }
+    }
+    countChars(str1);
+    // console.log(charCount)
+
+    // lets try for count occurance of word in a sentence
+    let wordCount=0;
+    let sentence = "java is powerful java is easy java has diffrent versions"
+    function countWordOccurance(sentence,target){
+        let words = sentence.split("");
+        // console.log(words)
+        for(let i=0;i<words.length;i++){
+            if(words[i]==target){
+                wordCount++;
+            }
+        }
+    }
+
+    countWordOccurance(sentence," ");
+    // console.log(wordCount);
+
+
+    vstr = "asif"
+    let vowelCount=0;
+    function countVowels(str){
+        for(let i=0;i<vstr.length;i++){
+            if("aeiou".includes(vstr[i])){
+                vowelCount++;
+            }
+        }
+    }
+    countVowels(vstr);
+    // console.log(vowelCount);
+
+
+    //find largest word in a sentence
+     
+    let sentence2 = "javascript-version2 is very interesting"
+
+
+    function findLargestWord(sentence2){
+        let words = sentence2.split(" ");
+        let longest="";
+        for(let i=0;i<words.length;i++){
+            if(words[i].length > longest.length){
+                longest = words[i];
+            }
+        }
+        return longest;
+    }
+      // console.log(findLargestWord(sentence2));
+
+
+    let arr=[-1,1,2,3,4,5];
+    function arraySum(arr){
+        let sum=0;
+        for(let i=0;i<arr.length;i++){
+            sum+=arr[i];
+        }
+
+        return sum;
+    }
+    // console.log(arraySum(arr));
+
+
+
+    function findMin(arr){
+        let small = arr[0];
+
+        for(let i=1;i<arr.length;i++){
+            if(arr[i]<small){
+                small = arr[i];
+            }
+        }
+        return small;
+
+
+    }
+  
+    console.log(findMin(arr));
+
+    
+
+
+
+</script>
+<body>
+    
+</body>
+</html>

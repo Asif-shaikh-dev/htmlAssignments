@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Papers Scissors Game </title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <div id="heading">
+        <h1>Rock Paper Scissors</h1>
+        <div
+            style="width: 300px; display: flex; justify-content: center; gap: 1rem; align-self: center;   ;">
+            <img onclick="refreshScores()" style="height: 40px;" src="./images/refresh.png" alt="">
+            <p style="align-self: center;">Refresh Game</p>
+        </div>
+        <button  id="auto-btn">
+            AutoPlay : OFF
+        </button>
+
+    </div>
+
+
+    <div class="choices">
+        <div onclick="playGame('rock')" class="choice" id="rock">
+            <img src="./images/rock.png" alt="">
+        </div>
+        <div onclick="playGame('paper')" class="choice" id="paper">
+            <img src="./images/paper.png" alt="">
+        </div>
+        <div onclick="playGame('scissors')" class="choice" id="scissors">
+            <img src="./images/scissors.png" alt="">
+        </div>
+    </div>
+
+
+
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p>You</p>
+        </div>
+        <div class="score">
+            <p id="comp-score">0</p>
+            <p>Comp</p>
+        </div>
+        <div class="score">
+            <p id="draw">0</p>
+            <p>Draw</p>
+        </div>
+        <div class="score">
+            <p id="total-games-played">0/10</p>
+            <p>Games Played</p>
+        </div>
+
+
+    </div>
+
+    <!-- <p class="table-score">
+  <table border="1" >
+        <thead>
+            <th>
+                User Score
+            </th>
+            <th>
+                Computer Score
+            </th>
+            <th>
+                Draw
+            </th>
+        </thead>
+
+        <tbody>
+            <tr >
+                <td id="user-score">
+                    0
+                </td>
+                <td id="comp-score">
+                    0
+                </td>
+                <td id="draw">
+                    0
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+    </p> -->
+
+
+
+    <!-- <button class="testBtn" onclick="playGame('rock')">Rock</button>
+    <button class="testBtn" onclick="playGame('paper')">Paper</button>
+    <button class="testBtn" onclick="playGame('scissors')">Scissors</button> -->
+    <div class="msg-container">
+        <p id="msg">Play your move</p>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
